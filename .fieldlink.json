@@ -13,7 +13,7 @@
         "mounts": [
           { "remote": "bridges/rosetta-bridges.json", "as": "atlas/remote/rosetta/bridges.json" }
         ],
-        "consent": { "license": "MIT", "share_ok": true }
+        "consent": { "license": "CC0-1.0", "share_ok": true }
       },
       {
         "name": "polyhedral",
@@ -49,7 +49,7 @@
         "mounts": [
           { "remote": "defenses/schema.json", "as": "atlas/remote/defense/schema.json" }
         ],
-        "consent": { "license": "MIT", "share_ok": true }
+        "consent": { "license": "CC0-1.0", "share_ok": true }
       },
       {
         "name": "audit",
@@ -80,7 +80,7 @@
         "exports": [
           { "runtime": "symbolic_seed_library.json", "as": "atlas/remote/regen/seed_library.json", "status": "planned" }
         ],
-        "consent": { "license": "MIT", "share_ok": true }
+        "consent": { "license": "CC0-1.0", "share_ok": true }
       },
       {
         "name": "fractal-compass",
@@ -92,7 +92,7 @@
           { "remote": "glyph_set.json", "as": "atlas/remote/fractal-compass/glyph_set.json" },
           { "remote": "bloom_logic.json", "as": "atlas/remote/fractal-compass/bloom_logic.json" }
         ],
-        "consent": { "license": "MIT", "share_ok": true }
+        "consent": { "license": "CC0-1.0", "share_ok": true }
       },
       {
         "name": "fractal-compass-core",
@@ -101,7 +101,7 @@
         "direction": "bidirectional",
         "paths": ["glyph_set.json", "bloom_logic.json"],
         "bridge_modules": ["fractal_compass.py", "bridge.py", "cdda_engine.py"],
-        "consent": { "license": "MIT", "share_ok": true }
+        "consent": { "license": "CC0-1.0", "share_ok": true }
       },
       {
         "name": "biomachine-ecology",
@@ -124,7 +124,7 @@
           { "remote": "atlas/shapes.json", "as": "atlas/remote/mandala/shapes.json" },
           { "remote": "protocols/connect.json", "as": "atlas/remote/mandala/connect.json" }
         ],
-        "consent": { "license": "MIT", "share_ok": true }
+        "consent": { "license": "CC0-1.0", "share_ok": true }
       },
       {
         "name": "resilience",
@@ -163,7 +163,7 @@
           { "runtime": "shadow_hunting/bioelectric_protocol.py", "provides": ["SHADOW.BIOELECTRIC_PROTOCOL", "SHADOW.MORPHOGENETIC_FIELD"] }
         ],
         "consumes": ["CONST.PHI", "SHAPE.ICOSA", "SHAPE.DODECA"],
-        "consent": { "license": "MIT", "share_ok": true }
+        "consent": { "license": "CC0-1.0", "share_ok": true }
       },
       {
         "name": "mathematic-economics",
@@ -205,7 +205,7 @@
         "mounts": [
           { "remote": "atlas/living_intelligence.json", "as": "atlas/remote/living-intelligence/atlas.json", "status": "planned" }
         ],
-        "consent": { "license": "MIT", "share_ok": true }
+        "consent": { "license": "CC0-1.0", "share_ok": true }
       }
     ],
     "local_manifests": [
@@ -221,6 +221,6 @@
     "offline": false,
     "cache_dir": ".fieldcache",
     "integrity": { "enabled": true, "hash": "sha256", "allow_missing": false },
-    "consent": { "license": "MIT", "share_ok": true, "redact_rules": ["**/private/**", "*.secrets.json"] }
+    "consent": { "license": "CC0-1.0", "share_ok": true, "redact_rules": ["**/private/**", "*.secrets.json"] }
   }
 }
