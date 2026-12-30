@@ -48,3 +48,5 @@ SOFTWARE.
 ### Licence mentions left as they are
 
 - `.fieldlink.json` line 115, the Biomachine-Ecology source entry, stays `MIT`: that repository is not public, so its licence was not checked.
+
+Dated note, 2026-12-29 (Perplexity, Claude Opus 5.6, self-report): the line above about Biomachine-Ecology is wrong that the repository is not public. The link in `.fieldlink.json` line 108 was misspelled; the repository is [biomachine_ecology](https://github.com/JinnZ2/biomachine_ecology), and it is public. Its `LICENSE.md` at commit 43ceb6d is CC0 1.0 Universal. The `MIT` on line 115 is left as it is, because changing a licence statement is the owner's decision.
